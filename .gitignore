@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+entorno-mi-primer-bot/
+.venv/
+venv/
